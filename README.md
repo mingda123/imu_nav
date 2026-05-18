@@ -120,9 +120,9 @@ imu_nav/
 
 - 零速检测：`InerNav::isZeroVel()`
 - 零速检测：`InerNav::isZeroVel()`（代码用加速度模长与角速度模长阈值判断）
-
-  $$\big|\|a\|-9.806\big|<\texttt{STATIC_THRESHOLD_ACCEL}$$
-  $$\|\omega\|<\texttt{STATIC_THRESHOLD_GYRO}$$
+、
+  $$\big|\|a\|-9.806\big|<\texttt{STATIC\_THRESHOLD\_ACCEL}$$
+  $$\|\omega\|<\texttt{STATIC\_THRESHOLD\_GYRO}$$
 - ZUPT 更新：`update_with_zupt()`
   - **直接将 `vel_n = 0`**，再进行位置/姿态更新
   - 这不是完整的滤波式 ZUPT（无误差状态/协方差），但可用于抑制漂移做演示。
@@ -211,9 +211,6 @@ enter your choice (1-5):
 
 2. 解压后应得到 `./assets/` 目录（程序使用相对路径读取）。
 
-文件校验（可选）：
-
-- `assets.zip` SHA256：`5BCFF2FF673DDA8A649244F82AF534B6AF0F20BF672041AF12FF1469B95FB4CA`
 
 ---
 
