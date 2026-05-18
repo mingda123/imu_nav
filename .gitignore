@@ -1,0 +1,7 @@
+# Large data files are distributed as a single archive.
+/assets/
+
+# Common local build outputs
+/build/
+/bin/
+/lib/
