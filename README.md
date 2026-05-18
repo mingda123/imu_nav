@@ -121,8 +121,8 @@ imu_nav/
 - 零速检测：`InerNav::isZeroVel()`
 - 零速检测：`InerNav::isZeroVel()`（代码用加速度模长与角速度模长阈值判断）
 、
-  $$\big|\|a\|-9.806\big|<\texttt{STATIC\_THRESHOLD\_ACCEL}$$
-  $$\|\omega\|<\texttt{STATIC\_THRESHOLD\_GYRO}$$
+  $$\big|\|a\|-9.806\big|<\texttt{STATIC\\_THRESHOLD\\_ACCEL}$$
+  $$\|\omega\|<\texttt{STATIC\\_THRESHOLD\\_GYRO}$$
 - ZUPT 更新：`update_with_zupt()`
   - **直接将 `vel_n = 0`**，再进行位置/姿态更新
   - 这不是完整的滤波式 ZUPT（无误差状态/协方差），但可用于抑制漂移做演示。
